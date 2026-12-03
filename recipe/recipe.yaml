@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pipda
-  version: "0.14.2"
+  version: "0.15.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pipda-${{ version }}.tar.gz
-  sha256: a6139c62e6ad23ecffc6cf08e0ffebe98f350504d41649ca03a87e8fdee1781b
+  sha256: 3c1b1613e7c46aa17e1fb7541d61007ba635797cff12a8b0ddd2cf673d40e73b
 
 build:
   number: 0
